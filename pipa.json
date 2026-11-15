@@ -1,1 +1,21 @@
-[]
+[
+    {
+        "date": "2026-11-15",
+        "datetime": 1794713097,
+        "files": [
+            {
+                "date": "2026-11-15",
+                "datetime": 1794713097,
+                "filename": "aospa-calcite-2-pipa-20261115.zip",
+                "os_patch_level": "2026-11-01",
+                "os_sdk_level": 37,
+                "sha256": "4f05e2995443942e48150bf5209a293e8d83b57582115def9ee5b1b40f246618",
+                "size": 1827698297,
+                "type": "stable",
+                "url": "https://master.dl.sourceforge.net/project/yumemichi/pipa/calcite/aospa-calcite-2-pipa-20261115.zip"
+            }
+        ],
+        "type": "stable",
+        "version": "Calcite 2"
+    }
+]
