@@ -1,21 +1,21 @@
 [
     {
-        "date": "2026-11-15",
-        "datetime": 1794713097,
+        "date": "2026-12-08",
+        "datetime": 1796726525,
         "files": [
             {
-                "date": "2026-11-15",
-                "datetime": 1794713097,
-                "filename": "aospa-calcite-2-pipa-20261115.zip",
-                "os_patch_level": "2026-11-01",
+                "date": "2026-12-08",
+                "datetime": 1796726525,
+                "filename": "aospa-calcite-3-pipa-20261208.zip",
+                "os_patch_level": "2026-12-05",
                 "os_sdk_level": 37,
-                "sha256": "4f05e2995443942e48150bf5209a293e8d83b57582115def9ee5b1b40f246618",
-                "size": 1827698297,
+                "sha256": "5b55907fc1faf4ed349f6e7e77d20d81ebcf07821c2853a892c6309f119f9088",
+                "size": 1829003508,
                 "type": "stable",
-                "url": "https://master.dl.sourceforge.net/project/yumemichi/pipa/calcite/aospa-calcite-2-pipa-20261115.zip"
+                "url": "https://master.dl.sourceforge.net/project/yumemichi/pipa/calcite/aospa-calcite-3-pipa-20261208.zip"
             }
         ],
         "type": "stable",
-        "version": "Calcite 2"
+        "version": "Calcite 3"
     }
 ]
